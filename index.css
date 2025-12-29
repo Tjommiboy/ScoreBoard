@@ -58,3 +58,8 @@ button {
   border: 1px solid #9aabd8;
   color: #9aabd8;
 }
+.reset {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
